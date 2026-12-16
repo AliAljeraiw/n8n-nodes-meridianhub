@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">MeridianHub — Architectural 3D · App-Navy-Rounded</title>
+  <defs>
+    <linearGradient id="outer-front" x2=".36" y2="1">
+      <stop offset="0" stop-color="#c8d9eb"/>
+      <stop offset="0.5" stop-color="#f9fbff"/>
+      <stop offset="1" stop-color="#b0c2d8"/>
+    </linearGradient>
+    <linearGradient id="shoulder" x2=".9" y2=".82">
+      <stop offset="0" stop-color="#aec4de"/>
+      <stop offset="0.5" stop-color="#99b1ce"/>
+      <stop offset="1" stop-color="#819dbc"/>
+    </linearGradient>
+    <linearGradient id="outer-cut" x2=".1" y2="1">
+      <stop offset="0" stop-color="#f4f9ff"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf4fc"/>
+    </linearGradient>
+    <linearGradient id="recess" x2="1" y2=".06">
+      <stop offset="0" stop-color="#b6cce3"/>
+      <stop offset="0.5" stop-color="#90a8c1"/>
+      <stop offset="1" stop-color="#748ead"/>
+    </linearGradient>
+    <linearGradient id="tower-front" x2=".8" y2=".5">
+      <stop offset="0" stop-color="#b5d4f8"/>
+      <stop offset="1" stop-color="#638fbd"/>
+    </linearGradient>
+    <linearGradient id="crown" x2=".25" y2="1">
+      <stop offset="0" stop-color="#bfd7f5"/>
+      <stop offset="0.5" stop-color="#d5e8ff"/>
+      <stop offset="1" stop-color="#f0f6ff"/>
+    </linearGradient>
+    <linearGradient id="tower-return" x2="1" y2=".16">
+      <stop offset="0" stop-color="#a3c8f0"/>
+      <stop offset="0.5" stop-color="#95bce7"/>
+      <stop offset="1" stop-color="#7ba5d4"/>
+    </linearGradient>
+  </defs>
+  <rect id="navy-tile" x=".5" y=".5" width="63" height="63" rx="14.5" fill="#0f2137" stroke="#38485d" stroke-width="1"/>
+  <g id="MeridianHub-Architectural-3D" transform="translate(9 9)">
+    <g id="left-pillar">
+      <path id="left-outer-front" fill="url(#outer-front)" d="M0 10L14 20V26L11 23V46H0Z"/>
+      <path id="left-shoulder" fill="url(#shoulder)" d="M0 10L14 20V26L8.14 20Z"/>
+      <path id="left-outer-cut" fill="url(#outer-cut)" d="M0 10L8.14 20L0 37.03Z"/>
+      <path id="left-recess" fill="url(#recess)" d="M8.14 20L11 23V46H8.14Z"/>
+      <path id="left-roof-edge" fill="#ffffff" opacity="0.45" d="M0 10L14 20L13.84 20.07L.34 10.42Z"/>
+      <path id="left-ridge" fill="#ffffff" opacity="0.38" d="M0 10L8.14 20L8.14 20.19L0 10.26Z"/>
+      <path id="left-return-edge" fill="#ffffff" opacity="0.32" d="M8.14 20L8.25 20.12V45.87L8.14 46Z"/>
+      <path id="left-base" fill="#061527" opacity="0.16" d="M0 46L.15 45.83H10.86L11 46Z"/>
+    </g>
+    <g id="central-pillar">
+      <path id="central-tower-front" fill="url(#tower-front)" d="M17 10L29 0V46H17Z"/>
+      <path id="central-crown" fill="url(#crown)" d="M17 10L29 0L20.84 14.5Z"/>
+      <path id="central-tower-return" fill="url(#tower-return)" d="M17 10L20.84 14.5V46H17Z"/>
+      <path id="central-crest" fill="#ffffff" opacity="0.45" d="M17 10L29 0L28.58 .57L17.18 10.16Z"/>
+      <path id="central-ridge" fill="#fff" opacity="0.29" d="M20.84 14.5L20.98 14.26V45.85L20.84 46Z"/>
+      <path id="central-right-edge" fill="#09182c" opacity="0.12" d="M29 0L28.82 .32V45.82L29 46Z"/>
+      <path id="central-base" fill="#061527" opacity="0.2" d="M17 46L17.14 45.83H28.82L29 46Z"/>
+    </g>
+    <g id="right-pillar" transform="translate(46 0) scale(-1 1)">
+      <path id="right-outer-front" fill="url(#outer-front)" d="M0 10L14 20V26L11 23V46H0Z"/>
+      <path id="right-shoulder" fill="url(#shoulder)" d="M0 10L14 20V26L8.14 20Z"/>
+      <path id="right-outer-cut" fill="url(#outer-cut)" d="M0 10L8.14 20L0 37.03Z"/>
+      <path id="right-recess" fill="url(#recess)" d="M8.14 20L11 23V46H8.14Z"/>
+      <path id="right-roof-edge" fill="#ffffff" opacity="0.45" d="M0 10L14 20L13.84 20.07L.34 10.42Z"/>
+      <path id="right-ridge" fill="#ffffff" opacity="0.38" d="M0 10L8.14 20L8.14 20.19L0 10.26Z"/>
+      <path id="right-return-edge" fill="#ffffff" opacity="0.32" d="M8.14 20L8.25 20.12V45.87L8.14 46Z"/>
+      <path id="right-base" fill="#061527" opacity="0.16" d="M0 46L.15 45.83H10.86L11 46Z"/>
+    </g>
+  </g>
+
+</svg>

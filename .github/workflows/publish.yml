@@ -1,0 +1,32 @@
+# For the PUBLIC repository github.com/AliAljeraiw/n8n-nodes-meridianhub (n8n verification requires a public
+# repo and npm provenance). Inert inside the MeridianHub monorepo: GitHub only runs workflows from the repo root.
+# Release: `npm run release` (bumps version, tags, pushes) → this workflow publishes with provenance.
+# Requires the repository secret NPM_TOKEN (an npm automation token for the package owner). $0.
+name: Publish to npm
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

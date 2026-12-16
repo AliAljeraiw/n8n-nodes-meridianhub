@@ -1,0 +1,57 @@
+{
+  "name": "n8n-nodes-meridianhub",
+  "version": "0.1.0",
+  "description": "MeridianHub real estate CRM nodes for n8n: send leads, contacts and follow-ups, and start workflows on new leads, contacts, Capture inquiries and completed follow-ups.",
+  "keywords": [
+    "n8n-community-node-package",
+    "meridianhub",
+    "real estate",
+    "crm",
+    "leads"
+  ],
+  "license": "MIT",
+  "homepage": "https://meridianhub.net/integrations",
+  "author": {
+    "name": "MeridianHub LLC",
+    "email": "support@meridianhub.net"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliAljeraiw/n8n-nodes-meridianhub.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist",
+    "!dist/tsconfig.tsbuildinfo",
+    "!dist/**/*.map"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MeridianHubApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/MeridianHub/MeridianHub.node.js",
+      "dist/nodes/MeridianHubTrigger/MeridianHubTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.6.4",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^19.0.4",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
